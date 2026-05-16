@@ -3,7 +3,7 @@ const { setServers } = require("node:dns");
 setServers(["1.1.1.1", "8.8.8.8"]);
 
 const express = require("express")
-const routes = require("./routes/route")
+
 const path = require('path');
 const mongoose = require('mongoose');
 const dotenv = require("dotenv")
@@ -19,9 +19,14 @@ mongoose.connect(uri)
 const app = express();
 app.set("view engine", "ejs")
 app.use(express.static(path.join(__dirname, 'public')));
-app.listen(3000, ()=>{
-console.log("listening on port 3000")
+app.use(express.json());
+
+app.listen(3000, (error)=>{
+  if(error) console.log("error starting server: ", error)
+  else console.log("listening on port 3000")
 })
+
+const routes = require("./routes/route")
 
 app.get("/", (req, res, next)=>{
     next()
