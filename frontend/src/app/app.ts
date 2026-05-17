@@ -1,10 +1,9 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { CostumerList } from './components/costumer-list/costumer-list';
-import { Register } from './components/register/register';
+import { Navbar } from './components/navbar/navbar';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, CostumerList, Register],
+  imports: [RouterOutlet, Navbar],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

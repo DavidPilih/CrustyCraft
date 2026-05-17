@@ -1,0 +1,46 @@
+$background_color: #D5D0CD;
+$text_color: white;
+$hovered_button1: #A2A392;
+$hovered_button: #6a6b5f;
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+#title{
+    padding: 2% 0 0 2%;
+}
+p{
+    font-family: Courier, monospace;
+}
+
+nav{
+    background-color: $background_color;
+    position:sticky;
+    top :0;
+    height: auto;
+}
+
+#title{
+    font-weight: bolder;
+    font-size: xx-large;
+}
+ul{
+    margin: 0 5px 0 5px;
+    display: flex;   
+    list-style: none;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+}
+li{
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+li:hover{
+    cursor:pointer;
+    color: $hovered_button;
+    text-shadow: 0 0 10px $hovered_button;
+}
